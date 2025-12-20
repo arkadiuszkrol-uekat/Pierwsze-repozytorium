@@ -1,0 +1,14 @@
+def is_palindrome(text: str) -> bool:
+    clean_text=text.replace(" ","").lower()
+    palindrom=""
+    for char in clean_text:
+       palindrom = char + palindrom
+    print(palindrom)
+    if clean_text==palindrom:
+        return True
+    else: 
+        return False    
+
+
+print(is_palindrome("Arek"))
+print(is_palindrome("KaJak"))
