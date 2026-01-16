@@ -18,9 +18,9 @@ async def enqueue_many():
 
     # powtarzamy pliki jeśli jest mniej niż 1000
     tasks_to_add = []
-    while len(tasks_to_add) < 1000:
+    while len(tasks_to_add) < 100:
         tasks_to_add.extend(files)
-    tasks_to_add = tasks_to_add[:1000]
+    tasks_to_add = tasks_to_add[:100]
 
     for i, file_path in enumerate(tasks_to_add, 1):
         await enqueue_task({"image_name": file_path.name})
